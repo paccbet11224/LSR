@@ -1,0 +1,93 @@
+{
+  "commit": "67afd0891d603adcc4458ff0449df306ef296b7a",
+  "files": [
+    {
+      "path": "dataset/Adeleke_Okonjo_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6529040afa6eeb93a115994b9e041bb83152c74",
+      "size": 2461825,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/a6529040afa6eeb93a115994b9e041bb83152c74"
+    },
+    {
+      "path": "dataset/Ethan_Hunt_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e27776d26cb6e8558c9745b314783187c5c305e9",
+      "size": 3595699,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/e27776d26cb6e8558c9745b314783187c5c305e9"
+    },
+    {
+      "path": "dataset/Kenta_Tanaka_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fee6be0133873bc8046a5f22501e39a02fbe8ac9",
+      "size": 1966517,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/fee6be0133873bc8046a5f22501e39a02fbe8ac9"
+    },
+    {
+      "path": "dataset/Kim_Ji_young_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7507b8408031ab88237f9619029efd7bc9b19bdf",
+      "size": 2467110,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/7507b8408031ab88237f9619029efd7bc9b19bdf"
+    },
+    {
+      "path": "dataset/Liam_O_Connor_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82e022a4d3a5acb2db920def9658aff753e16393",
+      "size": 2157949,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/82e022a4d3a5acb2db920def9658aff753e16393"
+    },
+    {
+      "path": "dataset/Lin_Wanyu_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccaa4e86076ee6b6e78ebedc0ff3e4dc0b4d13d6",
+      "size": 2498500,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/ccaa4e86076ee6b6e78ebedc0ff3e4dc0b4d13d6"
+    },
+    {
+      "path": "dataset/Oliver_Smith_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3baffef6a3a1d32f52885ba38cab9be5b50dc75",
+      "size": 2769234,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/a3baffef6a3a1d32f52885ba38cab9be5b50dc75"
+    },
+    {
+      "path": "dataset/Pak_Budi_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "442c612e945d288e3b0db42e844ebda6515d913c",
+      "size": 2064025,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/442c612e945d288e3b0db42e844ebda6515d913c"
+    },
+    {
+      "path": "dataset/Sarah_Miller_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99e07ad8788995b9042793fb64f494c024d24f18",
+      "size": 2830748,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/99e07ad8788995b9042793fb64f494c024d24f18"
+    },
+    {
+      "path": "dataset/Sophie_Dubois_dialogues_256k.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd3053db6ad74d4c25190453e2531077d21aabcd",
+      "size": 2978252,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/fd3053db6ad74d4c25190453e2531077d21aabcd"
+    },
+    {
+      "path": "eval/compute_llm_metrics_for_realmem.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4abf0ffc812b098bfda9f18b2239ea402a3e4ac5",
+      "size": 23072,
+      "url": "https://api.github.com/repos/AvatarMemory/RealMemBench/git/blobs/4abf0ffc812b098bfda9f18b2239ea402a3e4ac5"
+    }
+  ]
+}

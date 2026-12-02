@@ -1,0 +1,706 @@
+{
+  "paired_integrity": true,
+  "factual_grades": {
+    "direct-r0-lsr_v1": {
+      "parseable": true,
+      "strict_json": true,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "answer": true
+      }
+    },
+    "direct-r0-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "answer": true
+      }
+    },
+    "autonomous_audit-r0-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "autonomous_audit-r0-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r0-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r0-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "dependency_chain-r0-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "net_cents": true,
+        "reserve_cents": true,
+        "ops_cents": true,
+        "sales_cents": true,
+        "research_cents": true
+      }
+    },
+    "dependency_chain-r0-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "net_cents": true,
+        "reserve_cents": true,
+        "ops_cents": true,
+        "sales_cents": true,
+        "research_cents": true
+      }
+    },
+    "recovery-r0-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true
+      }
+    },
+    "recovery-r0-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true
+      }
+    },
+    "direct-r1-lsr_v2": {
+      "parseable": true,
+      "strict_json": true,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "answer": true
+      }
+    },
+    "direct-r1-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "answer": true
+      }
+    },
+    "autonomous_audit-r1-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "autonomous_audit-r1-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r1-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r1-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "dependency_chain-r1-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "net_cents": true,
+        "reserve_cents": true,
+        "ops_cents": true,
+        "sales_cents": true,
+        "research_cents": true
+      }
+    },
+    "dependency_chain-r1-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "net_cents": true,
+        "reserve_cents": true,
+        "ops_cents": true,
+        "sales_cents": true,
+        "research_cents": true
+      }
+    },
+    "recovery-r1-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true
+      }
+    },
+    "recovery-r1-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": false,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true
+      }
+    }
+  },
+  "tool_errors": {
+    "direct-r0-lsr_v1": [],
+    "direct-r0-lsr_v2": [],
+    "autonomous_audit-r0-lsr_v1": [],
+    "autonomous_audit-r0-lsr_v2": [],
+    "parallel_sessions-r0-lsr_v1": [],
+    "parallel_sessions-r0-lsr_v2": [
+      {
+        "tool": "session_spawn_batch",
+        "status": "COMPLETED",
+        "error": {
+          "code": "invalid_arguments",
+          "message": "Batch items require unique non-empty client_ref values"
+        }
+      }
+    ],
+    "dependency_chain-r0-lsr_v1": [
+      {
+        "tool": "eval_calculate",
+        "status": "COMPLETED",
+        "error": {
+          "code": "invalid_arguments",
+          "message": "Use a bounded integer expression with + - * // % and parentheses"
+        }
+      }
+    ],
+    "dependency_chain-r0-lsr_v2": [],
+    "recovery-r0-lsr_v1": [],
+    "recovery-r0-lsr_v2": [],
+    "direct-r1-lsr_v2": [],
+    "direct-r1-lsr_v1": [],
+    "autonomous_audit-r1-lsr_v2": [],
+    "autonomous_audit-r1-lsr_v1": [],
+    "parallel_sessions-r1-lsr_v2": [
+      {
+        "tool": "session_spawn_batch",
+        "status": "COMPLETED",
+        "error": {
+          "code": "invalid_arguments",
+          "message": "Batch items require unique non-empty client_ref values"
+        }
+      }
+    ],
+    "parallel_sessions-r1-lsr_v1": [],
+    "dependency_chain-r1-lsr_v2": [],
+    "dependency_chain-r1-lsr_v1": [
+      {
+        "tool": "eval_calculate",
+        "status": "COMPLETED",
+        "error": {
+          "code": "invalid_arguments",
+          "message": "Use a bounded integer expression with + - * // % and parentheses"
+        }
+      }
+    ],
+    "recovery-r1-lsr_v2": [],
+    "recovery-r1-lsr_v1": []
+  },
+  "repair_factual_grades": {
+    "parallel_sessions-r0-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r0-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r1-lsr_v2": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    },
+    "parallel_sessions-r1-lsr_v1": {
+      "parseable": true,
+      "strict_json": false,
+      "accepted_format": true,
+      "score": 1.0,
+      "correct": true,
+      "checks": {
+        "json": true,
+        "case_ids": true,
+        "north.net_cents": true,
+        "north.net_units": true,
+        "north.accepted_sales": true,
+        "north.flags": true,
+        "central.net_cents": true,
+        "central.net_units": true,
+        "central.accepted_sales": true,
+        "central.flags": true,
+        "south.net_cents": true,
+        "south.net_units": true,
+        "south.accepted_sales": true,
+        "south.flags": true,
+        "grand_total_cents": true
+      }
+    }
+  },
+  "repair_tool_errors": {
+    "parallel_sessions-r0-lsr_v1": [],
+    "parallel_sessions-r0-lsr_v2": [],
+    "parallel_sessions-r1-lsr_v2": [],
+    "parallel_sessions-r1-lsr_v1": []
+  },
+  "batch_evidence": {
+    "parallel_sessions-r0-lsr_v1": [],
+    "parallel_sessions-r0-lsr_v2": [
+      {
+        "items": 3,
+        "omitted_refs": 3,
+        "ok": true
+      }
+    ],
+    "parallel_sessions-r1-lsr_v2": [
+      {
+        "items": 3,
+        "omitted_refs": 3,
+        "ok": true
+      }
+    ],
+    "parallel_sessions-r1-lsr_v1": []
+  },
+  "repair_summary": [
+    {
+      "scenario": "parallel_sessions",
+      "profile": "lsr_v1",
+      "n": 2,
+      "task_success_rate": 1.0,
+      "execution_success_rate": 1.0,
+      "mean_quality": 1.0,
+      "median_seconds": 115.75799999997253,
+      "p95_seconds": 121.35999999998603,
+      "median_http_calls": 13.5,
+      "total_tokens": 197208,
+      "max_observed_llm_concurrency": 3
+    },
+    {
+      "scenario": "parallel_sessions",
+      "profile": "lsr_v2",
+      "n": 2,
+      "task_success_rate": 1.0,
+      "execution_success_rate": 1.0,
+      "mean_quality": 1.0,
+      "median_seconds": 99.4375,
+      "p95_seconds": 104.20299999997951,
+      "median_http_calls": 15.5,
+      "total_tokens": 264057,
+      "max_observed_llm_concurrency": 3
+    }
+  ],
+  "phases": {
+    "comprehensive": "reports\\real-v1-v2\\final-v4\\report.json",
+    "repair": "reports\\real-v1-v2\\postfix-v5\\report.json",
+    "json": "reports\\real-v1-v2\\json-diagnostic-v5\\report.json"
+  },
+  "summary": [
+    {
+      "scenario": "direct",
+      "profile": "lsr_v1",
+      "n": 2,
+      "task_success_rate": 0.5,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 3.430500000016764,
+      "p95_seconds": 4.454000000027008,
+      "median_http_calls": 1.5,
+      "total_tokens": 12469,
+      "max_observed_llm_concurrency": 1
+    },
+    {
+      "scenario": "direct",
+      "profile": "lsr_v2",
+      "n": 2,
+      "task_success_rate": 0.5,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 3.6559999999881256,
+      "p95_seconds": 4.375,
+      "median_http_calls": 1.5,
+      "total_tokens": 17744,
+      "max_observed_llm_concurrency": 1
+    },
+    {
+      "scenario": "autonomous_audit",
+      "profile": "lsr_v1",
+      "n": 2,
+      "task_success_rate": 0.5,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 74.83600000001024,
+      "p95_seconds": 92.29700000002049,
+      "median_http_calls": 7.5,
+      "total_tokens": 125498,
+      "max_observed_llm_concurrency": 1
+    },
+    {
+      "scenario": "autonomous_audit",
+      "profile": "lsr_v2",
+      "n": 2,
+      "task_success_rate": 1.0,
+      "execution_success_rate": 1.0,
+      "mean_quality": 1.0,
+      "median_seconds": 65.23399999999674,
+      "p95_seconds": 67.34299999999348,
+      "median_http_calls": 6.0,
+      "total_tokens": 117776,
+      "max_observed_llm_concurrency": 1
+    },
+    {
+      "scenario": "parallel_sessions",
+      "profile": "lsr_v1",
+      "n": 2,
+      "task_success_rate": 0.5,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 112.33600000001024,
+      "p95_seconds": 117.40700000000652,
+      "median_http_calls": 18.5,
+      "total_tokens": 259606,
+      "max_observed_llm_concurrency": 3
+    },
+    {
+      "scenario": "parallel_sessions",
+      "profile": "lsr_v2",
+      "n": 2,
+      "task_success_rate": 0.5,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 162.64050000000861,
+      "p95_seconds": 171.85899999999674,
+      "median_http_calls": 14.5,
+      "total_tokens": 295239,
+      "max_observed_llm_concurrency": 3
+    },
+    {
+      "scenario": "dependency_chain",
+      "profile": "lsr_v1",
+      "n": 2,
+      "task_success_rate": 0.0,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.0,
+      "median_seconds": 87.56999999997788,
+      "p95_seconds": 102.43699999997625,
+      "median_http_calls": 15.5,
+      "total_tokens": 204542,
+      "max_observed_llm_concurrency": 2
+    },
+    {
+      "scenario": "dependency_chain",
+      "profile": "lsr_v2",
+      "n": 2,
+      "task_success_rate": 0.0,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 78.42949999999837,
+      "p95_seconds": 91.90599999995902,
+      "median_http_calls": 13.5,
+      "total_tokens": 216849,
+      "max_observed_llm_concurrency": 2
+    },
+    {
+      "scenario": "recovery",
+      "profile": "lsr_v1",
+      "n": 2,
+      "task_success_rate": 0.5,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.5,
+      "median_seconds": 27.625,
+      "p95_seconds": 28.56199999997625,
+      "median_http_calls": 4.0,
+      "total_tokens": 47480,
+      "max_observed_llm_concurrency": 1
+    },
+    {
+      "scenario": "recovery",
+      "profile": "lsr_v2",
+      "n": 2,
+      "task_success_rate": 0.0,
+      "execution_success_rate": 1.0,
+      "mean_quality": 0.0,
+      "median_seconds": 28.398500000010245,
+      "p95_seconds": 29.719000000040978,
+      "median_http_calls": 5.0,
+      "total_tokens": 75746,
+      "max_observed_llm_concurrency": 1
+    }
+  ]
+}

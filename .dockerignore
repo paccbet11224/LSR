@@ -1,0 +1,11 @@
+.cache/
+.lsr/
+.venv/
+.git/
+dist/
+reports/
+evaluation/
+evaluation-linux/
+**/__pycache__/
+.env
+config.toml

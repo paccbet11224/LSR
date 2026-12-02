@@ -1,0 +1,29 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.lsr/
+dist/
+*.egg-info/
+.env
+
+# Local configuration, credentials, and runtime databases
+.env.*
+!.env.example
+config.toml
+*.dpapi
+*.pem
+*.p12
+*.pfx
+*.sqlite3*
+*.db-wal
+*.db-shm
+*.runtime.lock
+
+# Generated experiment evidence and machine-specific outputs
+/reports/
+/evaluation/
+/evaluation-linux/
+

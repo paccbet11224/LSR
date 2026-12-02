@@ -1,0 +1,60 @@
+profile = "lsr_v2"
+
+[feature_flags]
+# Independent overrides, for example: parallel_tool_calls = false
+
+[agent]
+name = "LSR"
+instructions = "Help the user. Use session tools only when beneficial. Verify deliverables."
+
+[llm]
+provider = "mock" # Set openai for a real endpoint; secret comes from LSR_API_KEY.
+model = "mock-model"
+base_url = "https://api.openai.com/v1"
+timeout = 60
+max_retries = 2
+output_token_parameter = "max_completion_tokens"
+# Only for explicitly JSON-only applications on a supporting endpoint:
+# response_format = "json_object"
+# Configure real provider quotas; all sessions share these hard limits.
+# requests_per_minute = 60
+# tokens_per_minute = 100000
+
+[runtime]
+final_output_format = "text" # Use json_object for an explicit validated JSON final-answer contract.
+max_concurrent_runs = 3
+max_concurrent_llm_calls = 3
+max_concurrent_tool_calls = 8
+max_concurrent_control_calls = 1
+max_active_sessions = 100
+max_queued_runs = 100
+max_child_sessions_per_session = 8
+max_session_depth = 4
+context_tokens = 32000
+output_tokens = 1024
+recent_messages = 50
+max_file_bytes = 1048576
+max_artifact_bytes = 2097152
+
+[budget]
+max_steps = 40
+max_llm_calls = 40
+max_tool_calls = 120
+max_input_tokens = 200000
+max_output_tokens = 20000
+max_total_tokens = 220000
+# max_tokens is accepted as an alias for max_total_tokens; use only one spelling.
+timeout_seconds = 300
+max_child_sessions = 8
+
+[storage]
+database_path = ".lsr/state.sqlite3"
+artifact_path = ".lsr/artifacts"
+workspace_path = ".lsr/workspaces"
+
+[skills]
+# directory = "./custom-skills"
+
+[logging]
+level = "WARNING"
+

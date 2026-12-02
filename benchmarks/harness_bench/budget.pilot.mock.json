@@ -1,0 +1,14 @@
+{
+  "max_tasks": 24,
+  "max_repetitions": 1,
+  "max_trials": 48,
+  "max_total_tokens": 2400000,
+  "per_task_tokens": 50000,
+  "max_total_cost": 0,
+  "per_task_timeout": 30,
+  "settings": {
+    "runtime": {"context_tokens": 16000, "output_tokens": 512},
+    "budget": {"max_steps": 10, "max_llm_calls": 10}
+  },
+  "authorization": {"enabled": false}
+}

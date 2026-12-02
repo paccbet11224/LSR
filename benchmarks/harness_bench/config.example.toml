@@ -1,0 +1,13 @@
+# The executable budget contract is budget.real.example.json. This file documents
+# matched LSR settings; it does not authorize paid calls.
+profile = "lsr_v2"
+[llm]
+provider = "openai"
+model = "SET_EXPLICIT_MODEL"
+temperature = 0.0
+[runtime]
+context_tokens = 32000
+output_tokens = 2048
+max_concurrent_runs = 3
+max_concurrent_llm_calls = 3
+max_concurrent_tool_calls = 8

@@ -1,0 +1,22 @@
+{
+  "max_tasks": 24,
+  "max_repetitions": 1,
+  "max_trials": 48,
+  "max_total_tokens": 24000000,
+  "per_task_tokens": 500000,
+  "max_total_cost": 0,
+  "per_task_cost": 0,
+  "per_task_timeout": 1800,
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model_service_id": "REPLACE_WITH_OFFICIAL_FROZEN_SERVICE_SHA256",
+  "harness_image": "REPLACE_WITH_LSR_IMAGE@sha256:...",
+  "linux_tool_sandbox_verified": false,
+  "thinking": "off",
+  "pricing": {"input_per_million": 0, "output_per_million": 0, "cached_per_million": 0, "source": "", "as_of": ""},
+  "authorization": {"enabled": false, "provider": "local", "model": "SET_EXPLICIT_MODEL"},
+  "settings": {
+    "llm": {"max_retries": 2, "temperature": 0, "requests_per_minute": 60, "tokens_per_minute": 200000},
+    "runtime": {"context_tokens": 32000, "output_tokens": 2048, "max_concurrent_runs": 3, "max_concurrent_llm_calls": 3, "max_concurrent_tool_calls": 8},
+    "budget": {"max_steps": 150, "max_llm_calls": 150, "max_tool_calls": 500}
+  }
+}

@@ -1,0 +1,15 @@
+# Public defaults from the supplied user guide. Do not put an API key in this file.
+# Recommended entry point: Start.cmd (local wizard and encrypted key loading).
+[llm]
+provider = "openai"
+base_url = "https://api.lynwe.com/v1"
+model = "deepseek-v4-flash"
+api_key_env = "SPARK_HK_API_KEY"
+output_token_parameter = "max_tokens"
+timeout = 60
+max_retries = 2
+
+[storage]
+database_path = ".lsr/real/state.sqlite3"
+artifact_path = ".lsr/real/artifacts"
+workspace_path = ".lsr/real/workspaces"
